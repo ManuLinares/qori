@@ -1,7 +1,6 @@
 {
   "authors": [ "Manu Linares" ],
   "sources": [ "src/**" ],
-  "test-sources": [ "test/**" ],
   "build-dir": "build",
   "output": "build",
   "targets": {
@@ -9,7 +8,7 @@
       "type": "executable",
       "linked-libraries": [
         "wayland-server",
-        "wlroots-0.21",
+        "wlroots-0.20",
         "xkbcommon"
       ]
     },
@@ -22,7 +21,7 @@
         "-s",
         "-Wl,--start-group",
         "-lwayland-server",
-        "-lwlroots-0.21",
+        "-lwlroots-0.20",
         "-lxkbcommon",
         "-ldisplay-info",
         "-lliftoff",

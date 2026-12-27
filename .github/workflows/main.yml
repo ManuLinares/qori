@@ -159,9 +159,9 @@ jobs:
           cd ..
           rm -rf pixman
 
-      - name: Build and Install wlroots (master)
+      - name: Build and Install wlroots (0.20)
         run: |
-          git clone --recursive --depth=1 --branch master https://gitlab.freedesktop.org/wlroots/wlroots.git
+          git clone --recursive --depth=1 --branch 0.20 https://gitlab.freedesktop.org/wlroots/wlroots.git
           cd wlroots
           meson setup build/ --buildtype=release --default-library=static -Dexamples=false -Dxwayland=disabled
           meson compile -C build/
@@ -172,11 +172,11 @@ jobs:
 
       - name: Create static library compatibility symlink
         run: |
-          # link libwlroots.a to libwlroots-0.21.a depending on where Meson installed it
+          # link libwlroots.a to libwlroots-0.20.a depending on where Meson installed it
           if [ -f /usr/local/lib/x86_64-linux-gnu/libwlroots.a ]; then
-            sudo ln -sf libwlroots.a /usr/local/lib/x86_64-linux-gnu/libwlroots-0.21.a
+            sudo ln -sf libwlroots.a /usr/local/lib/x86_64-linux-gnu/libwlroots-0.20.a
           elif [ -f /usr/local/lib/libwlroots.a ]; then
-            sudo ln -sf libwlroots.a /usr/local/lib/libwlroots-0.21.a
+            sudo ln -sf libwlroots.a /usr/local/lib/libwlroots-0.20.a
           fi
 
       - name: Setup C3 Compiler

@@ -755,8 +755,6 @@ struct WlrOutput
 	uint transform;
 	uint adaptive_sync_status;
 	uint render_format;
-	uint color_encoding;
-	uint color_range;
 	WlrImageDescription* image_description;
 	bool adaptive_sync_supported;
 	bool needs_frame;
@@ -807,8 +805,6 @@ struct WlrOutputState
 	double[4] buffer_src_box;
 	int[4] buffer_dst_box;
 	bool tearing_page_flip;
-	uint color_encoding;
-	uint color_range;
 	uint mode_type;
 	WlrOutputMode* mode;
 	struct custom_mode

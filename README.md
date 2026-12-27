@@ -85,7 +85,7 @@ sudo apt install libinput10 libseat1 libgbm1 libegl1 libgles2 libvulkan1 liblcms
 Building **qori** locally from source requires the following minimum library
 versions installed on your system:
 
-- **wlroots**: `~0.21.0-dev`
+- **wlroots**: `0.20`
 - **wayland-server**: `>= 1.25.0`
 - **wayland-protocols**: `>= 1.47`
 - **libxkbcommon**: `>= 1.8.0`
@@ -115,7 +115,7 @@ build/qori -s 'sfwbar & chromium --start-maximized & foot & thunar'
 ```json
 "linked-libraries": [
   "wayland-server",
-  "wlroots-0.21",
+  "wlroots-0.20",
   "xkbcommon"
 ]
 ```
